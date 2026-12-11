@@ -61,7 +61,7 @@ void setupWifiAccessPoint()
 
   // Make sure the password is at least 8 characters long
   Serial.println("Setting up soft access point...");
-  WiFi.softAP("wifi_belo", "jeraadthetnooit");
+  WiFi.softAP(WIFI_NAAM, WIFI_WACHTWOORD);
 
   // Display IP address to use for webserver
   IPAddress IP = WiFi.softAPIP();
